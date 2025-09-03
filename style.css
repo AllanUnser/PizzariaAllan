@@ -1,0 +1,353 @@
+:root {
+    --primary-color: #48A1D9; 
+    --secondary-color: #FFF8E1; 
+    --text-color: #333;
+    --white-color: #fff;
+    --background-light: #f9f9f9;
+    --green-button: #4CAF50;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+}
+
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: var(--text-color);
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 5%;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--white-color);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navbar a {
+    font-size: 1.1rem;
+    color: var(--white-color);
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    color: var(--secondary-color);
+}
+
+.btn-pejaja {
+    background-color: var(--green-button);
+    color: var(--primary-color);
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+#hero {
+     min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/img/pizzaFundo.png') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white-color);
+    padding-top: 80px; 
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    max-width: 600px;
+}
+
+
+#beneficios {
+    background-color: var(--background-light);
+}
+
+.beneficios-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--white-color);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.card i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+
+#sabores {
+    background-color: var(--white-color);
+}
+
+.sabores-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sabores-tags span {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sabores-tags span:hover {
+    background-color: #f0dab1;
+}
+
+
+#depoimentos {
+    background-color: var(--background-light);
+}
+
+.depoimento-card {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+}
+
+.depoimento-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.depoimento-texto {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.depoimento-autor {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.depoimento-nav button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.depoimento-nav button:hover {
+    background-color: #a72424;
+}
+
+
+.form-pedido {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.radio-group label, .checkbox-group label {
+    margin-bottom: 0;
+    font-weight: 400;
+}
+
+.radio-group input, .checkbox-group input {
+    width: auto;
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--green-button);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #45a049;
+}
+
+
+footer {
+    background-color: var(--text-color);
+    color: var(--white-color);
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: var(--white-color);
+    font-size: 1.5rem;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+
+.obrigado-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--background-light);
+    text-align: center;
+}
+
+.obrigado-container {
+    background-color: var(--white-color);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.obrigado-container h1 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .header {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        margin-top: 10px;
+    }
+
+    .navbar a {
+        margin: 0 10px;
+    }
+
+    #hero {
+        padding-top: 120px; 
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar a {
+        font-size: 1rem;
+        margin: 0 5px;
+    }
+    
+    .btn-pejaja {
+        padding: 6px 12px;
+    }
+}

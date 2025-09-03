@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria do Allan - A melhor da cidade!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">
+        <i class="fa-solid fa-pizza-slice"></i>&nbsp;Pizzaria do Allan
+        </a>
+        <nav class="navbar">
+            <a href="#hero">Início</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#sabores">Sabores</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#pedido" class="btn-pejaja">Peça já</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>A pizza quentinha que chega até você!</h1>
+            </div>
+        </section>
+
+        <section id="beneficios">
+            <h2>Por que escolher nossa pizzaria?</h2>
+            <div class="beneficios-container">
+                <div class="card">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h3>Ingredientes frescos</h3>
+                    <p>Utilizamos apenas ingredientes selecionados e de alta qualidade.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <h3>Entrega rápida</h3>
+                    <p>Sua pizza chega quentinha e no tempo certo para matar sua fome.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-heart"></i>
+                    <h3>Sabor inigualável</h3>
+                    <p>Uma receita única que conquista todos os paladares.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sabores">
+            <h2>Nossos Sabores</h2>
+            <div class="sabores-tags">
+                <span>Calabresa</span>
+                <span>Margherita</span>
+                <span>Frango com Catupiry</span>
+                <span>Portuguesa</span>
+                <span>Vegetariana</span>
+            </div>
+        </section>
+
+        <section id="depoimentos">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="depoimento-card">
+                <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Foto do cliente que deixou o depoimento" id="depoimento-img">
+                <p class="depoimento-texto" id="depoimento-texto">"Entrega super rápida, recomendo demais!"</p>
+                <p class="depoimento-autor" id="depoimento-autor">- João</p>
+            </div>
+            <div class="depoimento-nav">
+                <button id="btn-anterior">Anterior</button>
+                <button id="btn-proximo">Próximo</button>
+            </div>
+        </section>
+
+        <section id="pedido">
+            <h2>Peça já a sua pizza!</h2>
+            <form action="obrigado.html" class="form-pedido" id="form-pedido">
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+                <div class="form-group">
+                    <label for="endereco">Endereço de entrega</label>
+                    <input type="text" id="endereco" name="endereco" required>
+                </div>
+                <div class="form-group">
+                    <label for="sabor">Escolha o sabor</label>
+                    <select id="sabor" name="sabor" required>
+                        <option value="">Selecione um sabor...</option> <option value="calabresa">Calabresa</option>
+                        <option value="margherita">Margherita</option>
+                        <option value="frango">Frango com Catupiry</option>
+                        <option value="portuguesa">Portuguesa</option>
+                        <option value="vegetariana">Vegetariana</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Forma de pagamento:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="dinheiro" name="pagamento" value="dinheiro">
+                        <label for="dinheiro">Dinheiro</label>
+                        <input type="radio" id="cartao" name="pagamento" value="cartao">
+                        <label for="cartao">Cartão</label>
+                        <input type="radio" id="pix" name="pagamento" value="pix">
+                        <label for="pix">PIX</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Adicionais:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="borda" name="adicionais" value="borda">
+                        <label for="borda">Borda recheada</label>
+                        <input type="checkbox" id="bebida" name="adicionais" value="bebida">
+                        <label for="bebida">Bebida</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn-enviar">Enviar Pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Projeto - Pizzaria (TADS)</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2025 Pizzaria do Allan</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
